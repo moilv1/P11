@@ -1,0 +1,16 @@
+@use '../sass/mixins.scss' as *;
+@use '../sass/variables.scss' as *;
+
+
+.tags{
+    display: flex;
+    padding-left: 0;
+    margin: 0;
+    list-style-type: none;
+    color: white;
+    li{
+    padding: 0 20px 0 20px;
+    border-radius: 15px;
+    background: $primary-color;
+    }
+}

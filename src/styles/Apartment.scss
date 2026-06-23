@@ -1,0 +1,34 @@
+@use '../sass/mixins.scss' as *;
+@use '../sass/variables.scss' as *;
+
+.LogementDropDownContainer {
+    display: flex;
+    flex-direction: row;
+    margin: auto;
+    margin-bottom: 50px;
+    width: $base-logement-width;
+
+    > .DropDownContainer {
+        width: 85%;
+        padding: 0 5px 0 5px;
+    }
+
+    .equipements {
+        margin: 0;
+        padding: 0;
+    }
+
+    @media (max-width: 700px) {
+        flex-direction: column;
+            width: 100%;
+            .equipements {
+                padding-left: 20px;
+            }
+    }
+
+
+}
+//test squash commit 1
+//test squash commit 2
+//test squash commit 3
+

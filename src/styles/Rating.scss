@@ -1,0 +1,9 @@
+@use '../sass/mixins.scss' as *;
+@use '../sass/variables.scss' as *;
+
+
+.RedStars, .GreyStars {
+    padding-left: $stars-padding-left;
+    width: 12px;
+    height: 12px;
+}

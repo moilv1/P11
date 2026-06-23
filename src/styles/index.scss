@@ -1,0 +1,13 @@
+@use '../sass/mixins.scss' as *;
+@use '../sass/variables.scss' as *;
+
+
+body{
+    background-color: $white-color;
+    margin: 0;
+    font-family: montserrat;
+    max-height: 100%;
+}
+li{
+    list-style: none;
+}

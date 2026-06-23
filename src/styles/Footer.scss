@@ -1,0 +1,40 @@
+@use '../sass/mixins.scss' as *;
+@use '../sass/variables.scss' as *;
+
+
+footer{
+    background: $black-footer-color;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0 15px 0;
+    height: 209px;
+    gap: 25px;
+    img{
+        width: 8.3%;
+    }
+    p{
+        color: $white-color;
+    }
+}
+
+@media screen and (max-width: 425px) {
+    footer{
+        img{
+            width: 122px;
+        }
+        p{
+            line-height: 17px;
+            font-size: 12px;
+        }
+    }
+}
+
+@media screen and (min-width: 500px) {
+    footer{
+        img{
+            width: 150px;
+        }
+    }
+}
